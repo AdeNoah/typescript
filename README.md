@@ -34,3 +34,9 @@ I was made to understand that TypeScript types are very inportant for intellisen
 
 5. interface
 so it is possible to specify an object as a type in typescript, that is where interfaces come in. 
+
+5. classes and access modifiers 
+access modifiers has to do with public protected and private keyworks 
+* public: these are the default modifiers, and they show that members can be accessed from anywhere in the file 
+* protected: protected access modifiers show that the members are accesssible only within their deefining class and its subclasses  
+* private: private access modifiers show that the members are strictly accessible only within the defining class 

@@ -74,7 +74,12 @@ console.log(add(2, 4))
 
 
 // interface
-function fullName(person: {firstName: string, lastName: string}): string {
+interface Person {
+    firstName: string;
+    lastName: string;
+}
+
+function fullName(person: Person) {
     console.log(`${person.firstName} ${person.lastName}`);
 }
 
@@ -84,3 +89,40 @@ let p = {
 }
 
 fullName(p)
+
+
+
+// class and objects modifiers in typescript 
+
+class Employee {
+    employeeName: string;
+
+    constructor(name: string) {
+        this.employeeName = name;
+    }
+
+    greet() {
+        console.log(`hello ${this.employeeName}`)
+    }
+}
+
+let employee1 = new Employee ('Noe')
+console.log(employee1.employeeName)
+employee1.greet();
+
+class Manager extends Employee {
+    constructor(managerName: string) {
+        super(managerName)
+    }
+    delegateWork() {
+        console.log(`Manager delegating tasks`)
+    }
+}
+let manager1 = new Manager('John')
+manager1.delegateWork()
+manager1.greet()
+console.log(manager1.employeeName)
+
+
+// Access modifiers in typescript
+// public, private, protected
